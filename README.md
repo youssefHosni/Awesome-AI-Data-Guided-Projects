@@ -14,6 +14,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 
 
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for multi-agent orchestration. Complete project with task registry and quality gates. MIT licensed.
 ## [1. Guided Large Language Models Projects](https://levelup.gitconnected.com/10-guided-large-language-models-projects-to-build-your-portfolio-dc9bd79f09c?sk=fa1867433c0285c6f41470fba0d2198f) ## 
 
 * [Building a Conversational Chatbot with Langchain and Large Language Models](https://blog.gopenai.com/building-a-conversational-chatbot-with-langchain-and-large-language-models-dbfae17aae47)
