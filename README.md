@@ -16,6 +16,9 @@ A curated list of data science &amp; AI guided projects to start building your p
 
 ## [1. Guided Large Language Models Projects](https://levelup.gitconnected.com/10-guided-large-language-models-projects-to-build-your-portfolio-dc9bd79f09c?sk=fa1867433c0285c6f41470fba0d2198f) ## 
 
+- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) — 🤖 AI 监控 AI。全球首个由 AI 自身驱动开发的 Agent 监控系统。Vue3 前端 + Node.js 后端，开箱即用，Demo → http://47.109.47.116/ ![Dashboard](https://raw.githubusercontent.com/flik2002/openclaw-monitor-frontend/main/Openclaw%20Monitor.jpg)
+
+
 * [Building a Conversational Chatbot with Langchain and Large Language Models](https://blog.gopenai.com/building-a-conversational-chatbot-with-langchain-and-large-language-models-dbfae17aae47)
 * [Building a Conversational Chatbot with Langchain and Large Language Models](https://levelup.gitconnected.com/automating-youtube-script-writing-with-langchain-and-streamlit-a-step-by-step-guide-9786ebaec6be)
 * [Chat with your Document using OpenAI API & Streamlit](https://levelup.gitconnected.com/building-a-pdf-chat-app-using-langchain-openai-api-streamlit-3d95c27bda0)
