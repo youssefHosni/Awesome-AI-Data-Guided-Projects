@@ -1,6 +1,8 @@
 # Awesome-AI-Data-Guided-Projects  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 A curated list of data science &amp; AI guided projects to start building your portfolio
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. To turn projects into a portfolio, see the book [Data Science Portfolio for Success](https://todatabeyond.com/books/data-science-portfolio-for-success).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Awesome-AI-Data-Guided-Projects.svg)](https://github.com/youssefHosni/Awesome-AI-Data-Guided-Projects/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Awesome-AI-Data-Guided-Projects.svg)](https://GitHub.com/youssefHosni/Awesome-AI-Data-Guided-Projects/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Awesome-AI-Data-Guided-Projects.svg)](https://GitHub.com/youssefHosni/Awesome-AI-Data-Guided-Projects/issues/)
