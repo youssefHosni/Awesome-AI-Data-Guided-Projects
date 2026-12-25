@@ -16,7 +16,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 
 
 
-## [1. Guided Large Language Models Projects](https://levelup.gitconnected.com/10-guided-large-language-models-projects-to-build-your-portfolio-dc9bd79f09c?sk=fa1867433c0285c6f41470fba0d2198f) ## 
+## [1. Guided Large Language Models Projects](https://todatabeyond.com/blog/10-guided-large-language-models-projects-to-build-your-portfolio) ## 
 
 * [Building a Conversational Chatbot with Langchain and Large Language Models](https://blog.gopenai.com/building-a-conversational-chatbot-with-langchain-and-large-language-models-dbfae17aae47)
 * [Building a Conversational Chatbot with Langchain and Large Language Models](https://levelup.gitconnected.com/automating-youtube-script-writing-with-langchain-and-streamlit-a-step-by-step-guide-9786ebaec6be)
@@ -29,7 +29,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 * [Deploy Llama 2 on AWS SageMaker using DLC (Deep Learning Containers)](https://www.youtube.com/watch?v=rQq1m2aJ_fk&t=4s)
 * [Article/Blog Generation App using Llama2, Langchain, and Pexels](https://www.youtube.com/watch?v=MUADZ97GgZA)
 
-## [2. Guided LLM Fine-tuning Projects](https://levelup.gitconnected.com/14-free-large-language-models-fine-tuning-notebooks-532055717cb7?sk=ef3212821235db70871d72c86e179b07) ## 
+## [2. Guided LLM Fine-tuning Projects](https://todatabeyond.com/blog/14-free-large-language-models-fine-tuning-notebooks) ## 
 * [Efficiently Train Large Language Models with LoRA and Hugging Face](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/1.Efficiently_train_Large_Language_Models_with_LoRA_and_Hugging_Face.ipynb)
 * [Fine-Tune Llama 2 Model in a Colab Notebook](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/2.Fine_Tune_Your_Own_Llama_2_Model_in_a_Colab_Notebook.ipynb)
 * [Guanaco Chatbot Demo with LLaMA-7B Model](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/3.Guanaco%20Chatbot%20Demo%20with%20LLaMA-7B%20Model.ipynb)
@@ -45,7 +45,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 * [Finetuning OpenAI GPT3.5 Turbo](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/13.Fine_tuning_OpenAI_GPT_3_5_turbo.ipynb)
 * [Finetuning Mistral-7b using Autotrain Advanced](https://colab.research.google.com/github/ashishpatel26/LLM-Finetuning/blob/main/14.Finetuning_Mistral_7b_Using_AutoTrain.ipynb)  
 
-## [3. Guided Time Series Projects](https://levelup.gitconnected.com/13-guided-time-series-projects-to-build-your-portfolio-491d959f62af?sk=16cf83c0cdf4d428f08f706c75a1b5c5) ## 
+## [3. Guided Time Series Projects](https://todatabeyond.com/blog/13-guided-time-series-projects-to-build-your-portfolio) ## 
 
 ### 1. Forecasting Projects
 * [Stock Price Prediction And Forecasting Using Stacked LSTM- Deep Learning](https://www.youtube.com/watch?app=desktop&v=H6du_pfuznE)
@@ -66,7 +66,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 * [An End-to-End Unsupervised Anomaly Detection](https://engineering.teknasyon.com/an-end-to-end-unsupervised-anomaly-detection-c402facffee2)
 * [Time Series Anomaly Detection with PyFBAD](https://towardsdatascience.com/time-series-anomaly-detection-with-pyfbad-d37e5462c6c3)
 
-## [4. Guided Computer Vision Projects](https://medium.com/geekculture/master-computer-vision-and-boost-your-portfolio-with-these-10-end-to-end-projects-537fcd20db7c?sk=75d35d8c0554b4ba010814d65fa16e59) ## 
+## [4. Guided Computer Vision Projects](https://todatabeyond.com/blog/master-computer-vision-and-boost-your-portfolio-with-these-10-end-to-end-projects) ## 
 * [Build a Deep Facial Recognition App from Paper to Code](https://youtu.be/bK_k7eebGgc?list=PLgNJO2hghbmhHuhURAGbe6KWpiYZt0AMH)
 * [Real-Time Sign Language Detection Web App](https://youtu.be/ZTSRZt04JkY)
 * [Building Production-Ready Enterprise-Level Image Classifier with AWS & React](https://www.udemy.com/course/build-and-deploy-a-ml-model-to-production-with-aws-and-react/)
@@ -87,7 +87,7 @@ A curated list of data science &amp; AI guided projects to start building your p
 
 
  
-## [6. Guided Data Science Projects](https://pub.towardsai.net/10-end-to-end-guided-data-science-projects-to-build-your-portfolio-b7b9047fe6c9?sk=57b9ac02177d606a51cc22f43a817f5b) ## 
+## [6. Guided Data Science Projects](https://todatabeyond.com/blog/10-end-to-end-guided-data-science-projects-to-build-your-portfolio) ## 
 * [Predicting Data Science Salaries APP](https://www.youtube.com/playlist?list=PL2zq7klxX5ASFejJj80ob9ZAnBHdz5O1t)
 * [Real Estate Price Prediction APP](https://www.youtube.com/playlist?list=PLeo1K3hjS3uu7clOTtwsp94PcHbzqpAdg)
 * [Real-Time Data Analysis Application](https://www.youtube.com/watch?v=NFwNKkIkN6o&list=PLe1T0uBrDrfOYE8OwQvooPjmnP1zY3wFe&index=2)
